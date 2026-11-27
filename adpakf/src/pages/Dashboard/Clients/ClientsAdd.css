@@ -1,0 +1,141 @@
+.client-page{
+  padding:18px 22px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:#f5f7fa;
+  }
+  
+  /* HEADER */
+  
+  .client-header h2{
+  font-size:18px;
+  font-weight:600;
+  color:#32363a;
+  margin-bottom:2px;
+  }
+  
+  .client-header p{
+  font-size:12px;
+  color:#6a6d70;
+  margin-bottom:16px;
+  }
+  
+  /* CARD */
+  
+  .client-card{
+  background:white;
+  border:1px solid #e0e0e0;
+  border-radius:6px;
+  padding:20px;
+  }
+  
+  /* SECTION TITLE */
+  
+  .section-title{
+  font-size:13px;
+  font-weight:600;
+  color:#4a4a4a;
+  margin-bottom:12px;
+  }
+  
+  /* GRID */
+  
+  .form-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  }
+  
+  /* INPUT GROUP */
+  
+  .input-group{
+  display:flex;
+  flex-direction:column;
+  }
+  
+  .input-group label{
+  font-size:11px;
+  margin-bottom:4px;
+  color:#6a6d70;
+  }
+  
+  .input-group input,
+  .input-group textarea{
+  height:30px;
+  padding:4px 8px;
+  border:1px solid #d9d9d9;
+  border-radius:4px;
+  font-size:12px;
+  background:#ffffff;
+  transition:0.2s;
+  }
+  
+  .input-group textarea{
+  height:60px;
+  resize:none;
+  }
+  
+  .input-group input:focus,
+  .input-group textarea:focus{
+  outline:none;
+  border-color:#0a6ed1;
+  }
+  
+  /* FULL WIDTH */
+  
+  .full{
+  grid-column:span 3;
+  }
+  
+  /* BUTTONS */
+  
+  .form-actions{
+  display:flex;
+  justify-content:flex-end;
+  gap:8px;
+  margin-top:16px;
+  }
+  
+  .btn-primary{
+  background:#0a6ed1;
+  color:white;
+  border:none;
+  padding:6px 14px;
+  border-radius:4px;
+  font-size:12px;
+  cursor:pointer;
+  }
+  
+  .btn-primary:hover{
+  background:#0854a0;
+  }
+  
+  .btn-secondary{
+  background:#0a6ed1;
+  border:1px solid #d9d9d9;
+  padding:6px 14px;
+  border-radius:4px;
+  font-size:12px;
+  cursor:pointer;
+  }
+  
+  /* ALERTS */
+  
+  .alert{
+  font-size:12px;
+  padding:8px 10px;
+  border-radius:4px;
+  margin-bottom:12px;
+  }
+  
+  .alert.success{
+  background:#edf7ed;
+  color:#1e4620;
+  border:1px solid #c8e6c9;
+  }
+  
+  .alert.error{
+  background:#fdecea;
+  color:#611a15;
+  border:1px solid #f5c6cb;
+  }
+  

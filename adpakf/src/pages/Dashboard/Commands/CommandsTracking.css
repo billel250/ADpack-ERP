@@ -1,0 +1,261 @@
+.tracking-page {
+  padding: 0; /* Let parent handle padding if possible, or keep it if needed. Dashboard has 30px 40px already. */
+  background-color: transparent; /* Parent has background */
+  min-height: auto; 
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.tracking-header {
+  margin-bottom: 1.5rem;
+}
+
+.tracking-header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.2rem;
+}
+
+.tracking-header p {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* Search Bar & Filters Layout */
+.filters-wrapper {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.search-input-group {
+  flex: 1;
+  min-width: 250px;
+}
+
+.filter-select-group {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .filter-select-group {
+    width: auto;
+  }
+}
+
+.tracking-search-input {
+  width: 100%;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #1e293b;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.tracking-filter-select {
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #475569;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 140px;
+  flex: 1;
+}
+
+@media (min-width: 768px) {
+  .tracking-filter-select {
+    flex: none;
+    min-width: 160px;
+  }
+}
+
+.tracking-search-input:focus, .tracking-filter-select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.tracking-filter-select:hover {
+  border-color: #cbd5e1;
+  background-color: #f8fafc;
+}
+
+.alert-msg {
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.alert-msg.success {
+  background-color: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+.alert-msg.error {
+  background-color: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+/* TABLE STYLES - COMPACT & NO SCROLL */
+.tracking-table-container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  width: 100%;
+  overflow-x: auto; /* Enable scroll always if needed */
+}
+
+.tracking-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.82rem;
+  min-width: 1000px; /* Force minimum width to keep layout readable */
+}
+
+.tracking-table th {
+  background: #f8fafc;
+  padding: 0.75rem 0.5rem;
+  color: #64748b;
+  font-weight: 600;
+  border-bottom: 1px solid #e2e8f0;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.tracking-table td {
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+  word-break: break-all;
+}
+
+/* Column Widths */
+/* Optimized Column Widths for No-Scroll */
+.col-ref { width: 70px; }
+.col-client { width: 160px; }
+.col-date { width: 85px; }
+.col-payment { width: 100px; }
+.col-status { width: 110px; }
+.col-delivery { width: 90px; }
+.col-transmission { width: 90px; }
+.col-dispatch { width: 110px; }
+.col-actions { width: 50px; text-align: center; }
+
+.ref-text {
+  font-weight: 700;
+  color: #1e293b;
+  background: #f1f5f9;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+
+.client-cell {
+  display: flex;
+  flex-direction: column;
+}
+
+.client-name {
+  font-weight: 600;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.client-meta {
+  font-size: 0.7rem;
+  color: #94a3b8;
+}
+
+.payment-badge-small {
+  padding: 0.2rem 0.5rem;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.payment-badge-small.paid { background: #dcfce7; color: #166534; }
+.payment-badge-small.partial { background: #fef9c3; color: #854d0e; }
+.payment-badge-small.unpaid { background: #fee2e2; color: #991b1b; }
+.payment-badge-small.unbilled { background: #f1f5f9; color: #475569; }
+
+/* INPUTS & SELECTS - MINI */
+.status-select-mini, .table-select, .table-input-date {
+  padding: 0.3rem;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+  font-size: 0.8rem;
+  background: #fff;
+  width: 100%; /* Fill column */
+}
+
+.status-select-mini { font-weight: 600; }
+.status-select-mini.pas_encore { background: #f1f5f9; }
+.status-select-mini.en_cours { background: #eff6ff; color: #2563eb; }
+.status-select-mini.termine { background: #f0fdf4; color: #16a34a; }
+
+/* FIX ICON VISIBILITY */
+.gmail-icon-btn {
+  background: #fee2e2;
+  color: #ef4444;
+  border: 1px solid #fecaca;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 0;
+}
+
+.gmail-icon-btn svg {
+  display: block;
+  font-size: 14px; /* Force size */
+}
+
+.gmail-icon-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem;
+  color: #94a3b8;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.3;
+}
+
+@media (max-width: 1200px) {
+  .tracking-table-container { 
+    overflow-x: auto; 
+  }
+}

@@ -1,0 +1,316 @@
+/* Employees Page Modern Horizontal Styles */
+.employees-page.horizontal-layout {
+  padding: 0;
+  width: 100%;
+}
+
+.employees-page h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 2rem;
+  letter-spacing: -1px;
+}
+
+.emp-horizontal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Search Bar Styles */
+.search-bar-container {
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.8rem 1.2rem;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-main);
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+  transform: translateY(-2px);
+}
+
+.emp-card.horizontal {
+  display: flex;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.emp-card.horizontal:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+}
+
+.emp-card-header-side {
+  width: 150px;
+  background: var(--bg-main);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  border-right: 1px solid var(--border);
+}
+
+.emp-avatar.large {
+  width: 70px;
+  height: 70px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.2);
+}
+
+.emp-status-badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.emp-status-badge.active {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid #10b98133;
+}
+
+.emp-status-badge.inactive {
+  background: #fff1f2;
+  color: #e11d48;
+  border: 1px solid #f43f5e33;
+}
+
+.emp-card-main-content {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.emp-main-info h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.emp-pos {
+  font-size: 0.85rem;
+  color: var(--primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.emp-details-row {
+  display: flex;
+  gap: 2rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.emp-financial-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  gap: 1rem;
+  border: 1px solid var(--border);
+}
+
+.fin-item label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.fin-item span {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.fin-item.deduction span {
+  color: #e11d48;
+}
+
+.fin-item.bonus span {
+  color: #10b981;
+}
+
+.fin-item.rate-daily span, .fin-item.rate-hourly span, .pos-val {
+  color: #10b981; /* Green for gain rate */
+}
+
+.fin-item.net {
+  background: #10b981; /* Success Green */
+  margin: -1rem -1.5rem -1rem auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 140px;
+  box-shadow: -5px 0 15px rgba(16, 185, 129, 0.2);
+}
+
+.fin-item.net label {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.fin-item.net .net-val {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+/* Detailed Financial Highlight Classes */
+.emp-salary-val.net {
+  color: #059669;
+  font-weight: 800;
+}
+
+.emp-salary-val.deduction {
+  color: #e11d48;
+  font-weight: 700;
+}
+
+.emp-absence-badge {
+  background: #f1f5f9;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+  font-weight: 600;
+}
+
+.emp-actions-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn-small {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-absence {
+  background: #fff1f2;
+  color: #e11d48;
+  border: 1px solid rgba(225, 29, 72, 0.1);
+}
+
+.btn-absence:hover {
+  background: #e11d48;
+  color: #fff;
+}
+
+.btn-overtime {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid rgba(16, 185, 129, 0.1);
+}
+
+.btn-overtime:hover {
+  background: #059669;
+  color: #fff;
+}
+
+.mini-form button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.3rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.emp-log-section {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.log-group {
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.log-group.red {
+  background: #fff1f2;
+  color: #e11d48;
+  border: 1px solid rgba(225, 29, 72, 0.1);
+}
+
+.log-group.green {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid rgba(16, 185, 129, 0.1);
+}
+
+.log-group i {
+  cursor: pointer;
+  margin-left: 0.25rem;
+  opacity: 0.6;
+}
+
+.log-group i:hover { opacity: 1; }
+
+@media (max-width: 1024px) {
+  .emp-financial-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .fin-item.net {
+    border-radius: 10px;
+    margin: 0;
+  }
+}
+
+.emp-form-footer {
+  margin-top: 2rem;
+}

@@ -1,0 +1,30 @@
+
+# Laravel environment and secrets
+adpak/.env
+adpak/.env.*
+!adpak/.env.example
+
+# Laravel dependencies and runtime files
+adpak/vendor/
+adpak/node_modules/
+adpak/storage/logs/*
+adpak/storage/framework/cache/*
+adpak/storage/framework/sessions/*
+adpak/storage/framework/views/
+
+# React dependencies and generated build
+adpakf/node_modules/
+adpakf/build/
+
+# Local development files
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+tmp_dcl_render.html
+dbadpack_original_backup.sql
+test-write.txt

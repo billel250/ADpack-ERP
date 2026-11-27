@@ -1,0 +1,284 @@
+.sidebar {
+  width: 250px;
+  background-color: #34495e;
+  color: white;
+  height: 100vh;
+  padding: 20px 10px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.2);
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid rgba(255,255,255,0.1);
+  padding-bottom: 10px;
+}
+
+.sidebar-logo-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.logo span {
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+nav {
+  flex-grow: 1;
+}
+
+.menu-main {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: #ecf0f1;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+  text-align: left;
+  position: relative; /* Base for notification badges */
+}
+
+.menu-main:hover {
+  background-color: #2c3e50;
+  color: #fff;
+}
+
+.menu-main.active {
+  background-color: #2c3e50;
+  border-left: 4px solid #3498db;
+}
+
+.menu-main svg {
+  margin-right: 12px;
+  font-size: 18px;
+}
+
+/* Icon Colors from the First Version */
+.icon-clients, .icon-users { color: #2ecc71 !important; } /* Green */
+.icon-commands { color: #e91e63 !important; } /* Pink */
+.icon-stock { color: #e74c3c !important; } /* Red */
+.icon-factures { color: #3498db !important; } /* Blue */
+.icon-list, .icon-add { color: #f1c40f !important; } /* Yellow */
+.icon-tracking { color: #2563eb !important; } /* Blue (Tracking) */
+
+.submenu {
+  margin-left: 20px;
+  border-left: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 15px;
+}
+
+.submenu-link {
+  display: flex;
+  align-items: center;
+  padding: 8px 20px;
+  text-decoration: none;
+  color: #bdc3c7;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.submenu-link:hover {
+  color: #fff;
+  background-color: #2c3e50;
+}
+
+.submenu-link.active {
+  color: #3498db;
+  font-weight: bold;
+}
+
+.submenu-link svg {
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.btn-logout {
+  width: calc(100% - 10px);
+  margin: 20px 5px;
+  padding: 12px;
+  background-color: #fce4e4;
+  color: #e74c3c;
+  border: 1px solid #f9c2c2;
+  border-radius: 8px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-logout:hover {
+  background-color: #e74c3c !important;
+  color: #fff !important;
+}
+
+/* Scrollbar Style */
+.sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+.sidebar::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.1);
+}
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+}
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.sidebar-close-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .sidebar {
+    left: -280px;
+    width: 280px;
+    transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.3);
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+
+  .sidebar-close-btn {
+    display: block;
+  }
+}
+
+.user-role-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+  margin-top: 5px;
+  display: inline-block;
+  letter-spacing: 0.5px;
+}
+
+.role-admin {
+  background-color: rgba(46, 204, 113, 0.2);
+  color: #2ecc71;
+  border: 1px solid rgba(46, 204, 113, 0.5);
+}
+
+.role-gestionnaire {
+  background-color: rgba(241, 196, 15, 0.2);
+  color: #f1c40f;
+  border: 1px solid rgba(241, 196, 15, 0.5);
+}
+
+.role-financier {
+  background-color: rgba(52, 152, 219, 0.2);
+  color: #3498db;
+  border: 1px solid rgba(52, 152, 219, 0.5);
+}
+
+/* ── Badges de notification (Factures & Stock) ── */
+
+/* Badge principal sur le bouton de menu */
+.notification-badge {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  border-radius: 12px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse-badge 2s infinite;
+}
+
+.notification-badge.red {
+  background: #ef4444;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.5);
+}
+
+.notification-badge.orange {
+  background: #f97316;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.5);
+}
+
+/* Badge secondaire dans le sous-menu */
+.submenu-badge {
+  border-radius: 12px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  font-size: 11px;
+  font-weight: bold;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.submenu-badge.red {
+  background: #ef4444;
+  color: #fff;
+  box-shadow: 0 2px 4px rgba(239, 68, 68, 0.4);
+}
+
+.submenu-badge.orange {
+  background: #f97316;
+  color: #fff;
+  border-radius: 10px;
+  padding: 0 6px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* Animation pulsation pour attirer l'attention */
+@keyframes pulse-badge {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.15); }
+}
+
+/* Lien sous-menu avec badge : espace entre texte et badge */
+.submenu-link-with-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.submenu-link-badge-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+

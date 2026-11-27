@@ -1,0 +1,145 @@
+.commands-page{
+  padding:20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:#f5f7fa;
+  }
+  
+  /* HEADER */
+  
+  .commands-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+  }
+  
+  .commands-title{
+  font-size:18px;
+  font-weight:600;
+  color:#32363a;
+  }
+  
+  .commands-subtitle{
+  font-size:12px;
+  color:#6a6d70;
+  }
+  
+  /* SEARCH */
+  
+  .commands-search input{
+  height:30px;
+  font-size:12px;
+  padding:4px 8px;
+  border:1px solid #d9d9d9;
+  border-radius:4px;
+  }
+  
+  /* TABLE */
+  
+  .commands-table{
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+  border:1px solid #e0e0e0;
+  }
+  
+  .commands-table th{
+  background:#f7f7f7;
+  font-size:12px;
+  font-weight:600;
+  color:#4a4a4a;
+  text-align:left;
+  padding:8px;
+  border-bottom:1px solid #e0e0e0;
+  }
+  
+  .commands-table td{
+  font-size:12px;
+  padding:8px;
+  border-bottom:1px solid #f0f0f0;
+  }
+  
+  .commands-table tr:hover{
+  background:#fafafa;
+  }
+  
+  /* PRODUCTS */
+  
+  .product-chip{
+  display:inline-block;
+  background:#eef2f7;
+  border-radius:4px;
+  padding:3px 6px;
+  font-size:11px;
+  margin-right:4px;
+  margin-bottom:4px;
+  }
+  
+  /* STATUS */
+  
+  .status{
+  padding:3px 8px;
+  font-size:11px;
+  border-radius:4px;
+  font-weight:500;
+  }
+  
+  .status-envoyer {
+    background: #10b981;
+    color: #fff;
+  }
+
+/* User Badge Styles */
+.user-badge-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user-role-tag {
+  font-size: 10px;
+  text-transform: uppercase;
+  background: #f1f5f9;
+  color: #64748b;
+  padding: 2px 6px;
+  border-radius: 4px;
+  width: fit-content;
+  font-weight: 700;
+}
+  
+  .status-attente {
+    background: #f59e0b;
+    color: #fff;
+  }
+  
+  /* ACTIONS */
+  
+  .actions{
+  display:flex;
+  gap:6px;
+  justify-content:center;
+  }
+  
+  .action-btn{
+  border:none;
+  background:#f1f1f1;
+  padding:5px 7px;
+  border-radius:4px;
+  cursor:pointer;
+  font-size:12px;
+  }
+  
+  .action-btn:hover{
+  background:#e0e0e0;
+  }
+  
+  .action-delete{
+  background:#fdecea;
+  color: red;
+  }
+  
+  .action-send{
+  background:#e3f2fd;
+  }
+
+  

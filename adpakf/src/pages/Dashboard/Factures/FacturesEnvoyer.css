@@ -1,0 +1,82 @@
+/* Container */
+.corporate-container {
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 25px 30px;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+  }
+  
+  /* Title */
+  .corporate-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  /* Table */
+  .table-container {
+    overflow-x: hidden;
+  }
+  
+  .corporate-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    table-layout: auto;
+    word-break: break-word;
+  }
+  
+  .corporate-table th,
+  .corporate-table td {
+    padding: 8px 10px;
+    border: 1px solid #e5e7eb;
+    text-align: left;
+  }
+  
+  .corporate-table th {
+    background-color: #f3f4f6;
+    font-weight: 600;
+  }
+  
+  /* Hover Row */
+  .corporate-table tbody tr:hover {
+    background-color: #f9fafb;
+  }
+  
+  /* Centered text */
+  .text-center {
+    text-align: center;
+  }
+  
+  /* Status Chip */
+  .status-chip {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: capitalize;
+  }
+  .status-chip.envoyer { background-color: #10b981; } /* green */
+  .status-chip.encours { background-color: #ffc107; } /* yellow */
+  .status-chip.annule { background-color: #dc3545; } /* red */
+  
+  /* Button */
+  .btn-primary {
+    padding: 6px 12px;
+    background-color: #004080;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .btn-primary:hover {
+    background-color: #002f5a;
+  }
+  
